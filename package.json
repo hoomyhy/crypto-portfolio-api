@@ -1,0 +1,50 @@
+{
+  "name": "web3-research-mcp",
+  "version": "1.0.5",
+  "description": "Deep crypto research MCP server; runs locally using public sources",
+  "main": "dist/server.js",
+  "type": "module",
+  "bin": {
+    "web3-research-mcp": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "web3",
+    "crypto",
+    "research",
+    "mcp",
+    "claude",
+    "ai"
+  ],
+  "author": "hoomyhy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hoomyhy/crypto-portfolio-api.git"
+  },
+  "homepage": "https://github.com/hoomyhy/crypto-portfolio-api#readme",
+  "bugs": "https://github.com/hoomyhy/crypto-portfolio-api/issues",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "cheerio": "^1.0.0-rc.12",
+    "duck-duck-scrape": "^2.2.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.13.23",
+    "fast-uri": "^3.1.9"
+  }
+}
